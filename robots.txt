@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jqbengenharia.com.br/sitemap.xml
